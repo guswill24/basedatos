@@ -1,0 +1,131 @@
+2026-03-25 00:22:53.828 UTC [10080] LOG:  starting PostgreSQL 16.13 (Ubuntu 16.13-0ubuntu0.24.04.1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, 64-bit
+2026-03-25 00:22:53.828 UTC [10080] LOG:  listening on IPv6 address "::1", port 5433
+2026-03-25 00:22:53.828 UTC [10080] LOG:  listening on IPv4 address "127.0.0.1", port 5433
+2026-03-25 00:22:53.830 UTC [10080] LOG:  listening on Unix socket "/tmp/.s.PGSQL.5433"
+2026-03-25 00:22:53.835 UTC [10083] LOG:  database system was shut down at 2026-03-25 00:20:57 UTC
+2026-03-25 00:22:53.840 UTC [10080] LOG:  database system is ready to accept connections
+2026-03-25 00:27:53.924 UTC [10081] LOG:  checkpoint starting: time
+2026-03-25 00:27:58.051 UTC [10081] LOG:  checkpoint complete: wrote 44 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=4.113 s, sync=0.010 s, total=4.128 s; sync files=11, longest=0.003 s, average=0.001 s; distance=261 kB, estimate=261 kB; lsn=0/1530B20, redo lsn=0/1530AE8
+2026-03-25 00:29:16.306 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.306 UTC [12969] STATEMENT:  ALTER SCHEMA public OWNER TO postgres;
+2026-03-25 00:29:16.307 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.307 UTC [12969] STATEMENT:  ALTER DOMAIN public."bıgınt" OWNER TO postgres;
+2026-03-25 00:29:16.309 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.309 UTC [12969] STATEMENT:  ALTER TYPE public.mpaa_rating OWNER TO postgres;
+2026-03-25 00:29:16.310 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.310 UTC [12969] STATEMENT:  ALTER DOMAIN public.year OWNER TO postgres;
+2026-03-25 00:29:16.311 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.311 UTC [12969] STATEMENT:  ALTER FUNCTION public._group_concat(text, text) OWNER TO postgres;
+2026-03-25 00:29:16.313 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.313 UTC [12969] STATEMENT:  ALTER FUNCTION public.film_in_stock(p_film_id integer, p_store_id integer, OUT p_film_count integer) OWNER TO postgres;
+2026-03-25 00:29:16.314 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.314 UTC [12969] STATEMENT:  ALTER FUNCTION public.film_not_in_stock(p_film_id integer, p_store_id integer, OUT p_film_count integer) OWNER TO postgres;
+2026-03-25 00:29:16.316 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.316 UTC [12969] STATEMENT:  ALTER FUNCTION public.get_customer_balance(p_customer_id integer, p_effective_date timestamp with time zone) OWNER TO postgres;
+2026-03-25 00:29:16.317 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.317 UTC [12969] STATEMENT:  ALTER FUNCTION public.inventory_held_by_customer(p_inventory_id integer) OWNER TO postgres;
+2026-03-25 00:29:16.322 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.322 UTC [12969] STATEMENT:  ALTER FUNCTION public.inventory_in_stock(p_inventory_id integer) OWNER TO postgres;
+2026-03-25 00:29:16.323 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.323 UTC [12969] STATEMENT:  ALTER FUNCTION public.last_day(timestamp with time zone) OWNER TO postgres;
+2026-03-25 00:29:16.324 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.324 UTC [12969] STATEMENT:  ALTER FUNCTION public.last_updated() OWNER TO postgres;
+2026-03-25 00:29:16.328 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.328 UTC [12969] STATEMENT:  ALTER TABLE public.customer_customer_id_seq OWNER TO postgres;
+2026-03-25 00:29:16.338 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.338 UTC [12969] STATEMENT:  ALTER TABLE public.customer OWNER TO postgres;
+2026-03-25 00:29:16.339 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.339 UTC [12969] STATEMENT:  ALTER FUNCTION public.rewards_report(min_monthly_purchases integer, min_dollar_amount_purchased numeric) OWNER TO postgres;
+2026-03-25 00:29:16.340 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.340 UTC [12969] STATEMENT:  ALTER AGGREGATE public.group_concat(text) OWNER TO postgres;
+2026-03-25 00:29:16.341 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.341 UTC [12969] STATEMENT:  ALTER TABLE public.actor_actor_id_seq OWNER TO postgres;
+2026-03-25 00:29:16.345 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.345 UTC [12969] STATEMENT:  ALTER TABLE public.actor OWNER TO postgres;
+2026-03-25 00:29:16.347 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.347 UTC [12969] STATEMENT:  ALTER TABLE public.category_category_id_seq OWNER TO postgres;
+2026-03-25 00:29:16.350 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.350 UTC [12969] STATEMENT:  ALTER TABLE public.category OWNER TO postgres;
+2026-03-25 00:29:16.352 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.352 UTC [12969] STATEMENT:  ALTER TABLE public.film_film_id_seq OWNER TO postgres;
+2026-03-25 00:29:16.356 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.356 UTC [12969] STATEMENT:  ALTER TABLE public.film OWNER TO postgres;
+2026-03-25 00:29:16.357 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.357 UTC [12969] STATEMENT:  ALTER TABLE public.film_actor OWNER TO postgres;
+2026-03-25 00:29:16.358 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.358 UTC [12969] STATEMENT:  ALTER TABLE public.film_category OWNER TO postgres;
+2026-03-25 00:29:16.361 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.361 UTC [12969] STATEMENT:  ALTER TABLE public.actor_info OWNER TO postgres;
+2026-03-25 00:29:16.362 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.362 UTC [12969] STATEMENT:  ALTER TABLE public.address_address_id_seq OWNER TO postgres;
+2026-03-25 00:29:16.366 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.366 UTC [12969] STATEMENT:  ALTER TABLE public.address OWNER TO postgres;
+2026-03-25 00:29:16.367 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.367 UTC [12969] STATEMENT:  ALTER TABLE public.city_city_id_seq OWNER TO postgres;
+2026-03-25 00:29:16.370 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.370 UTC [12969] STATEMENT:  ALTER TABLE public.city OWNER TO postgres;
+2026-03-25 00:29:16.371 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.371 UTC [12969] STATEMENT:  ALTER TABLE public.country_country_id_seq OWNER TO postgres;
+2026-03-25 00:29:16.376 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.376 UTC [12969] STATEMENT:  ALTER TABLE public.country OWNER TO postgres;
+2026-03-25 00:29:16.378 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.378 UTC [12969] STATEMENT:  ALTER TABLE public.customer_list OWNER TO postgres;
+2026-03-25 00:29:16.380 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.380 UTC [12969] STATEMENT:  ALTER TABLE public.film_list OWNER TO postgres;
+2026-03-25 00:29:16.382 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.382 UTC [12969] STATEMENT:  ALTER TABLE public.inventory_inventory_id_seq OWNER TO postgres;
+2026-03-25 00:29:16.383 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.383 UTC [12969] STATEMENT:  ALTER TABLE public.inventory OWNER TO postgres;
+2026-03-25 00:29:16.385 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.385 UTC [12969] STATEMENT:  ALTER TABLE public.language_language_id_seq OWNER TO postgres;
+2026-03-25 00:29:16.386 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.386 UTC [12969] STATEMENT:  ALTER TABLE public.language OWNER TO postgres;
+2026-03-25 00:29:16.389 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.389 UTC [12969] STATEMENT:  ALTER TABLE public.nicer_but_slower_film_list OWNER TO postgres;
+2026-03-25 00:29:16.390 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.390 UTC [12969] STATEMENT:  ALTER TABLE public.payment_payment_id_seq OWNER TO postgres;
+2026-03-25 00:29:16.392 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.392 UTC [12969] STATEMENT:  ALTER TABLE public.payment OWNER TO postgres;
+2026-03-25 00:29:16.393 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.393 UTC [12969] STATEMENT:  ALTER TABLE public.payment_p2022_01 OWNER TO postgres;
+2026-03-25 00:29:16.394 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.394 UTC [12969] STATEMENT:  ALTER TABLE public.payment_p2022_02 OWNER TO postgres;
+2026-03-25 00:29:16.396 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.396 UTC [12969] STATEMENT:  ALTER TABLE public.payment_p2022_03 OWNER TO postgres;
+2026-03-25 00:29:16.397 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.397 UTC [12969] STATEMENT:  ALTER TABLE public.payment_p2022_04 OWNER TO postgres;
+2026-03-25 00:29:16.399 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.399 UTC [12969] STATEMENT:  ALTER TABLE public.payment_p2022_05 OWNER TO postgres;
+2026-03-25 00:29:16.400 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.400 UTC [12969] STATEMENT:  ALTER TABLE public.payment_p2022_06 OWNER TO postgres;
+2026-03-25 00:29:16.402 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.402 UTC [12969] STATEMENT:  ALTER TABLE public.payment_p2022_07 OWNER TO postgres;
+2026-03-25 00:29:16.403 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.403 UTC [12969] STATEMENT:  ALTER TABLE public.rental_rental_id_seq OWNER TO postgres;
+2026-03-25 00:29:16.404 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.404 UTC [12969] STATEMENT:  ALTER TABLE public.rental OWNER TO postgres;
+2026-03-25 00:29:16.410 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.410 UTC [12969] STATEMENT:  ALTER TABLE public.rental_by_category OWNER TO postgres;
+2026-03-25 00:29:16.413 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.413 UTC [12969] STATEMENT:  ALTER TABLE public.sales_by_film_category OWNER TO postgres;
+2026-03-25 00:29:16.414 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.414 UTC [12969] STATEMENT:  ALTER TABLE public.staff_staff_id_seq OWNER TO postgres;
+2026-03-25 00:29:16.419 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.419 UTC [12969] STATEMENT:  ALTER TABLE public.staff OWNER TO postgres;
+2026-03-25 00:29:16.420 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.420 UTC [12969] STATEMENT:  ALTER TABLE public.store_store_id_seq OWNER TO postgres;
+2026-03-25 00:29:16.421 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.421 UTC [12969] STATEMENT:  ALTER TABLE public.store OWNER TO postgres;
+2026-03-25 00:29:16.423 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.423 UTC [12969] STATEMENT:  ALTER TABLE public.sales_by_store OWNER TO postgres;
+2026-03-25 00:29:16.425 UTC [12969] ERROR:  role "postgres" does not exist
+2026-03-25 00:29:16.425 UTC [12969] STATEMENT:  ALTER TABLE public.staff_list OWNER TO postgres;
+2026-03-25 00:32:53.123 UTC [10081] LOG:  checkpoint starting: time
+2026-03-25 00:36:18.078 UTC [10081] LOG:  checkpoint complete: wrote 2046 buffers (12.5%); 0 WAL file(s) added, 0 removed, 1 recycled; write=204.880 s, sync=0.069 s, total=204.955 s; sync files=439, longest=0.008 s, average=0.001 s; distance=19791 kB, estimate=19791 kB; lsn=0/288F0D0, redo lsn=0/2884AB0
+2026-03-25 00:45:55.591 UTC [10081] LOG:  checkpoint starting: immediate force wait
+2026-03-25 00:45:55.599 UTC [10081] LOG:  checkpoint complete: wrote 1 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.009 s; sync files=1, longest=0.001 s, average=0.001 s; distance=42 kB, estimate=17817 kB; lsn=0/288F508, redo lsn=0/288F4D0
+2026-03-25 00:46:01.413 UTC [21700] FATAL:  database "pagila" does not exist
+2026-03-25 00:47:29.910 UTC [22436] ERROR:  database "pagila" already exists
+2026-03-25 00:47:29.910 UTC [22436] STATEMENT:  CREATE DATABASE pagila;
+2026-03-25 00:50:55.663 UTC [10081] LOG:  checkpoint starting: time
+2026-03-25 00:53:30.253 UTC [10081] LOG:  checkpoint complete: wrote 1546 buffers (9.4%); 0 WAL file(s) added, 0 removed, 1 recycled; write=154.497 s, sync=0.087 s, total=154.590 s; sync files=439, longest=0.018 s, average=0.001 s; distance=10452 kB, estimate=17080 kB; lsn=0/32C4728, redo lsn=0/32C46F0
